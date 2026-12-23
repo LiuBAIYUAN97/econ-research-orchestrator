@@ -6,6 +6,8 @@ Synthesized from **《经管数据获取与清洗手册》（2026，28章）**, 
 
 **Four Iron Principles:** (1) Raw files are strictly read-only; (2) Every cleaning step is scripted; (3) Every filtering/coding decision is documented with rationale; (4) Every output traces back to its exact source and version.
 
+> **China Data Tool Discovery:** For 211 indexed Chinese data acquisition Agent Skills and MCP servers (economics, finance, city/environment, policy texts, firm risk/bidding, Hong Kong/Taiwan data, and microdata APIs), load `references/12-china-data-skills-and-mcp-catalog.md`. All entries require local verification (marked `未安装实测`/`未连接实测` as of 2026-12-21).
+
 ### Six Required Data Deliverables
 
 1. Data Requirements Sheet (population, unit of observation, outcome reference period, treatment exposure, covariates, license).

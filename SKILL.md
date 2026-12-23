@@ -1,6 +1,6 @@
 ---
 name: econ-research-orchestrator
-description: 'End-to-end economics research orchestrator uniting theoretical modeling (pAI-Econ v1.5), a 10-manual empirical econometrics and causal inference library (Stata 19 causal manual, The Effect 2nd ed., modern DID/IV/FE/Mechanism playbooks, data cleaning, Stata code templates, and 2026 Social Science Agent Skills governance), and economics-grade academic writing/humanizing (Academic Humanizer Econ Edition). Use for full-lifecycle economics research: topic discovery, literature positioning, reality checks, canonical model matching, theoretical or empirical-companion modeling, proof verification, data engineering, DID/IV/FE/mechanism identification, Stata/R/Python coding, manuscript drafting, AI-tell removal, funding proposals, referee simulation, R&R rebuttals, and cold-start replication. Triggers: 经济学全流程科研, 选题定位, 理论建模, 实证伴随模型, 因果识别, DID, 工具变量, 固定效应, 机制分析, 数据清洗, Stata代码, 论文润色, 去AI味, 审稿模拟, R&R回复, 复现包.'
+description: 'End-to-end economics research orchestrator uniting theoretical modeling (pAI-Econ v1.5), a 10-manual empirical econometrics library (Stata 19, The Effect 2nd ed., DID/IV/FE/Mechanism, data cleaning, Stata templates, 2026 Agent Skills), a 211-entry China Data Skill & MCP catalog, and Academic Humanizer (Econ). Use for topic discovery, literature checks, modeling, proof verification, China/macro/firm data sourcing, DID/IV/FE/mechanism design, Stata/R/Python coding, drafting, AI-tell removal, grants, referee simulation, R&R rebuttals, and replication. Triggers: 经济学全流程科研, 选题定位, 理论建模, 因果识别, DID, 工具变量, 固定效应, 机制分析, 数据清洗, 中国数据, MCP, Stata代码, 论文润色, 去AI味, 审稿模拟, R&R回复, 复现包.'
 ---
 # Econ Research Orchestrator
 
@@ -43,6 +43,7 @@ Determine the researcher's current entry point before loading detailed reference
 | `fe-panel-specialist` | High-dimensional FE, industry/province-by-year FE, PPML, Nickell bias, within-SD interpretation | `references/09-fixed-effects-and-panel.md` |
 | `mechanism-specialist` | Causal mediation, IOT, Kwon-Roth full mediation test, CDE, Imai sensitivity, competing channels | `references/10-mechanism-analysis-playbook.md` |
 | `data-stata-repro` | Data acquisition/cleaning (CFPS/CGSS/firms/patents), Stata 17-19 templates, FAIR replication | `references/11-data-engineering-stata-and-agent-ops.md` |
+| `china-data-mcp` | Discovering Chinese data Agent Skills & MCP servers (211 entries across economics, finance, city/env, policy, firms) | `references/12-china-data-skills-and-mcp-catalog.md` |
 | `writing-humanize` | Structural narrative rewrite (Layer 0), AI-tell removal (Layers 1-5), or grants (Layer 6) | `references/04-academic-humanizer-econ.md` |
 | `audit-and-review` | Pre-submission math/evidence check, 5-Persona Referee Council, R&R rebuttal, cold-start repro | `references/06-review-and-rebuttal.md`, `references/01-standing-rules.md` |
 
@@ -74,7 +75,7 @@ Goal: Anchor the mechanism in a canonical economic lineage, build a coherent mod
 
 Goal: Build a clean, auditable analysis sample and execute modern, referee-proof causal identification tightly mapped to the theoretical mechanism. Load `references/03-empirical-methodology.md` first, then load the matching specialist module (`07` to `11`).
 
-1. **Data Scheme, Cleaning, and Freeze (`references/11-data-engineering-stata-and-agent-ops.md`):** Keep raw files read-only; script all cleaning with primary-key assertions (`isid`), merge diagnostics, missing-code distinction, price deflation, and a 20-item sample acceptance check before freezing the analysis dataset.
+1. **Data Sourcing, Cleaning, and Freeze (`references/11-data-engineering-stata-and-agent-ops.md`, `references/12-china-data-skills-and-mcp-catalog.md`):** When sourcing Chinese macro, city-yearbook, listed-firm, bidding, patent, policy, or spatial data, consult the 211-entry China Data Skill & MCP catalog (flagging `未安装实测`/`未连接实测` status and API/license checks before installing).  Keep raw files read-only; script all cleaning with primary-key assertions (`isid`), merge diagnostics, missing-code distinction, price deflation, and a 20-item sample acceptance check before freezing the analysis dataset.
 2. **Causal Design and Estimand Lock (`references/03-empirical-methodology.md`):** Use DAGs (back-door/front-door/collider audit) to lock the exact estimand (ATT, ATE, LATE, or conditional sensitivity) and avoid post-treatment bad controls.
 3. **Specialist Identification and Estimation:**
    - **DID (`references/07-did-modern-playbook.md`):** Classify design (Classical, SAD, HAD, SFSD); use heterogeneity-robust estimators (`csdid`, `xthdidregress`, `did_imputation`, `did_multiplegt_dyn`, `xtswitchdid`, `lpdid`); pair event studies with `sup-t` bands, TOST equivalence, and `HonestDiD` bounds.
